@@ -1,0 +1,19 @@
+# approved-media-sms-delivery
+
+> Typed Python example for approved media SMS template and signature delivery.
+
+## What this repository proves
+
+User outcome: A typed approval decision connects media assets to one runnable creator notification.
+Use case: media-sms-delivery
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai_client().sms.batch`
+
+Infrai capabilities used: sms.batch.send
+Runnable entry points: `src/main.py`
+Verification sources: `tests/test_media_delivery.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
